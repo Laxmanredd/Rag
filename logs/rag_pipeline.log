@@ -1,0 +1,19 @@
+{"ts": "2026-04-21T05:15:21.946037Z", "level": "INFO", "logger": "indexer", "msg": "Initializing Indexer..."}
+{"ts": "2026-04-21T05:15:21.969328Z", "level": "INFO", "logger": "sentence_transformers.base.model", "msg": "No device provided, using cpu"}
+{"ts": "2026-04-21T05:15:22.434786Z", "level": "WARNING", "logger": "huggingface_hub.utils._http", "msg": "'[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json"}
+{"ts": "2026-04-21T05:15:22.437221Z", "level": "WARNING", "logger": "huggingface_hub.utils._http", "msg": "Retrying in 1s [Retry 1/5]."}
+{"ts": "2026-04-21T05:15:23.440518Z", "level": "INFO", "logger": "sentence_transformers.base.model", "msg": "No modules.json found for sentence-transformers/all-MiniLM-L6-v2, initializing a new SentenceTransformer model."}
+{"ts": "2026-04-21T05:15:23.785394Z", "level": "WARNING", "logger": "huggingface_hub.utils._http", "msg": "'[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json"}
+{"ts": "2026-04-21T05:15:23.786222Z", "level": "WARNING", "logger": "huggingface_hub.utils._http", "msg": "Retrying in 1s [Retry 1/5]."}
+{"ts": "2026-04-21T05:21:25.301512Z", "level": "INFO", "logger": "indexer", "msg": "Initializing Indexer..."}
+{"ts": "2026-04-21T05:21:25.321901Z", "level": "INFO", "logger": "sentence_transformers.base.model", "msg": "No device provided, using cpu"}
+{"ts": "2026-04-21T05:21:25.546166Z", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json \"HTTP/1.1 403 Forbidden\""}
+{"ts": "2026-04-21T05:21:25.547992Z", "level": "INFO", "logger": "sentence_transformers.base.model", "msg": "No modules.json found for sentence-transformers/all-MiniLM-L6-v2, initializing a new SentenceTransformer model."}
+{"ts": "2026-04-21T05:21:25.655520Z", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json \"HTTP/1.1 403 Forbidden\""}
+{"ts": "2026-04-21T05:21:25.756890Z", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json \"HTTP/1.1 403 Forbidden\""}
+{"ts": "2026-04-21T05:38:08.490544Z", "level": "INFO", "logger": "indexer", "msg": "Initializing Indexer..."}
+{"ts": "2026-04-21T05:38:08.507026Z", "level": "INFO", "logger": "sentence_transformers.base.model", "msg": "No device provided, using cpu"}
+{"ts": "2026-04-21T05:38:08.507716Z", "level": "INFO", "logger": "sentence_transformers.base.model", "msg": "No modules.json found for ./models/all-MiniLM-L6-v2, initializing a new SentenceTransformer model."}
+{"ts": "2026-04-21T05:43:34.074823Z", "level": "INFO", "logger": "indexer", "msg": "Initializing Indexer..."}
+{"ts": "2026-04-21T05:43:34.092626Z", "level": "INFO", "logger": "sentence_transformers.base.model", "msg": "No device provided, using cpu"}
+{"ts": "2026-04-21T05:43:34.093019Z", "level": "INFO", "logger": "sentence_transformers.base.model", "msg": "Loading SentenceTransformer model from ./models/all-MiniLM-L6-v2."}
